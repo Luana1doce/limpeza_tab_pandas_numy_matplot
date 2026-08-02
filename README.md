@@ -1,4 +1,4 @@
- Sales Data Cleaning and Analysis with Python
+ # Sales Data Cleaning and Analysis with Python
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python">
@@ -7,17 +7,17 @@
   <img src="https://img.shields.io/badge/Matplotlib-Data%20Visualization-orange">
 </p>
 
- Project Overview
+## Project Overview
 
-This project demonstrates a data cleaning and exploratory analysis workflow using Python.
+This project demonstrates a complete data cleaning and exploratory data analysis workflow using Python.
 
-The original dataset intentionally contained several data quality issues, such as inconsistent text formatting, duplicated records, missing values, invalid numeric values, and dates stored in multiple formats.
+The original dataset contained several data quality issues, including inconsistent product names, duplicated records, missing values, mixed uppercase and lowercase text, different date formats, negative numeric values, and inconsistent state names.
 
-The objective was to transform the raw dataset into a clean and reliable dataset suitable for analysis and visualization.
+The main objective was to transform the raw dataset into a clean, standardized, and reliable dataset ready for analysis and visualization.
 
 ---
 
- Technologies Used
+## Technologies Used
 
 * Python
 * Pandas
@@ -26,42 +26,39 @@ The objective was to transform the raw dataset into a clean and reliable dataset
 
 ---
 
- Data Cleaning Process
+## Data Cleaning
 
-The following transformations were performed:
+During the cleaning process, the following operations were performed:
 
-* Standardized product and state names.
-* Converted uppercase and lowercase text to a consistent format.
+* Standardized uppercase and lowercase text.
 * Removed leading and trailing spaces.
+* Standardized date separators.
+* Converted dates into the correct datetime format.
+* Removed rows containing missing values (NaN).
+* Removed duplicate records.
 * Corrected inconsistent product names.
 * Replaced state abbreviations with their full names.
-* Removed missing values (NaN).
-* Removed duplicate records.
-* Converted dates from different formats into a valid datetime format.
-* Standardized date separators.
 * Converted negative quantities and prices into positive values.
-
-```
-
----
-
-Exploratory Data Analysis
-
-The project includes analyses such as:
-
-* Most frequent products
-* Product sales quantity
-* Product revenue
-* State with the highest number of sales
-* Unit price distribution
-* Most common prices
-* Maximum product price
+* Created a new column for revenue analysis.
 
 ---
 
- Visualizations
+## Exploratory Data Analysis
 
-The following charts were generated using Matplotlib:
+The dataset was explored to answer questions such as:
+
+* Which product generates the highest revenue?
+* Which product is sold the most?
+* Which state has the highest number of sales?
+* What is the most common unit price?
+* What is the highest unit price?
+* Which products appear most frequently in the dataset?
+
+---
+
+## Data Visualization
+
+The project includes visualizations created with Matplotlib, such as:
 
 * Product Revenue
 * Quantity Sold by Product
@@ -69,45 +66,45 @@ The following charts were generated using Matplotlib:
 
 ---
 
- Output Files
+## Project Output
 
-After processing the data, the project generates:
+After processing, the project generates:
 
-* Clean CSV dataset
+* Cleaned CSV dataset
 * Product Revenue chart
-* Product Sales chart
+* Quantity Sold by Product chart
 * Sales by State chart
 
 ---
 
-Learning Objectives
-
-This project was developed to strengthen practical skills in:
+## Skills Demonstrated
 
 * Data Cleaning
 * Data Transformation
 * Exploratory Data Analysis (EDA)
 * Data Visualization
-* Working with Pandas DataFrames
-* Feature Creation
+* Data Validation
+* Feature Engineering
+* Pandas DataFrames
+* NumPy Operations
 * Business Metrics
 
 ---
 
- Future Improvements
+## Future Improvements
 
 * Interactive dashboard with Streamlit
+* SQL database integration
+* Automated PDF reports
 * Statistical analysis
-* Automated report generation (PDF)
-* SQL integration
-* Machine Learning sales forecasting
+* Sales forecasting using Machine Learning
 
 ---
 
- Author
+## Author
 
-Luana Sousa
+**Luana Sousa**
 
 Systems Analysis and Development Student
 
-Passionate about Data Analysis, Machine Learning and Artificial Intelligence.
+Currently building projects focused on Data Analysis, Machine Learning, Artificial Intelligence, and Python.
