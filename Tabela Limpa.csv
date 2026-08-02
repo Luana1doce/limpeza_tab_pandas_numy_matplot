@@ -1,0 +1,219 @@
+ID_Venda,Data,Cliente,Estado,Cidade,Produto,Quantidade,Preco_Unitario,Receita
+1,2024-03-11,Daniela,Sao Paulo,Campinas,Notebook Lenovo,4,250,1000
+2,2024-01-24,Gabriela,Sao Paulo,São Paulo,Notebook Dell,4,120,480
+3,2024-03-12,Larissa,Minas Gerais,Belo Horizonte,Headset Gamer,3,2499,7497
+4,2024-01-24,Marcos,Sao Paulo,São Paulo,Webcam Hd,2,1299,2598
+5,2024-01-02,Marcos,Minas Gerais,Belo Horizonte,Headset Gamer,2,799,1598
+6,2024-06-18,Henrique,São Paulo,São Paulo,Notebook Lenovo,5,180,900
+7,2024-04-03,Gabriela,Minas Gerais,Uberlândia,Headset Gamer,6,1299,7794
+8,2024-06-11,Paula,Minas Gerais,Uberlândia,Notebook Lenovo,4,250,1000
+9,2024-02-28,Isabela,São Paulo,Campinas,Webcam Hd,6,2499,14994
+10,2024-06-16,Eduarda,São Paulo,Campinas,Webcam Hd,7,3599,25193
+11,2024-05-29,Henrique,Minas Gerais,Uberlândia,Monitor Lg,7,1299,9093
+12,2024-02-09,Natália,São Paulo,Sorocaba,Notebook Dell,7,180,1260
+13,2024-01-03,Daniela,Minas Gerais,Uberlândia,Monitor Lg,5,1299,6495
+14,2024-03-08,João,Sao Paulo,Sorocaba,Headset Gamer,3,180,540
+15,2024-02-11,Rafael,Rio de Janeiro,Rio de Janeiro,Mouse Logitech,1,1299,1299
+16,2024-01-15,Rafael,São Paulo,Sorocaba,Monitor Lg,2,180,360
+17,2024-05-01,Otávio,Minas Gerais,Belo Horizonte,Mouse Logitech,3,799,2397
+18,2024-06-15,Daniela,Minas Gerais,Belo Horizonte,Ssd 1Tb,8,3599,28792
+19,2024-05-30,Ana,São Paulo,Sorocaba,Webcam Hd,4,399,1596
+20,2024-01-18,Henrique,São Paulo,Sorocaba,Notebook Dell,6,180,1080
+21,2024-02-03,Rafael,Minas Gerais,Belo Horizonte,Teclado Mecânico,8,399,3192
+22,2024-04-20,Paula,Minas Gerais,Belo Horizonte,Notebook Lenovo,7,2499,17493
+23,2024-03-27,Gabriela,Rio De Janeiro,Rio de Janeiro,Notebook Dell,4,399,1596
+24,2024-04-28,Daniela,Rio de Janeiro,Rio de Janeiro,Mouse Logitech,2,3599,7198
+25,2024-04-14,Natália,São Paulo,Campinas,Teclado Mecânico,8,399,3192
+26,2024-08-03,Rafael,Rio de Janeiro,Rio de Janeiro,Notebook Dell,5,2499,12495
+27,2024-05-28,Bruno,São Paulo,Sorocaba,Teclado Mecânico,1,1299,1299
+28,2024-05-10,Carlos,São Paulo,São Paulo,Mouse Logitech,3,180,540
+29,2024-06-01,Larissa,Minas Gerais,Belo Horizonte,Teclado Mecânico,2,2499,4998
+30,2024-04-11,Larissa,Rio de Janeiro,Rio de Janeiro,Teclado Mecânico,5,3599,17995
+32,2024-04-22,João,São Paulo,Campinas,Monitor Lg,5,120,600
+33,2024-05-21,Gabriela,São Paulo,Campinas,Notebook Lenovo,5,799,3995
+34,2024-01-14,Bruno,Rio de Janeiro,Niterói,Headset Gamer,7,799,5593
+35,2024-04-23,Daniela,São Paulo,Sorocaba,Monitor Lg,7,120,840
+36,2024-05-29,Eduarda,Rio de Janeiro,Niterói,Notebook Dell,3,2499,7497
+37,2024-02-23,Otávio,Rio de Janeiro,Rio de Janeiro,Notebook Dell,2,1299,2598
+38,2024-01-07,Henrique,Rio De Janeiro,Rio de Janeiro,Mouse Logitech,6,2499,14994
+39,2024-04-30,Marcos,São Paulo,Campinas,Ssd 1Tb,4,3599,14396
+40,2024-02-19,Carlos,Minas Gerais,Uberlândia,Notebook Dell,6,799,4794
+41,2024-05-17,Isabela,Minas Gerais,Uberlândia,Ssd 1Tb,1,180,180
+42,2024-04-21,Daniela,Minas Gerais,Belo Horizonte,Notebook Lenovo,6,2499,14994
+43,2024-04-21,Otávio,Minas Gerais,Uberlândia,Notebook Dell,4,1299,5196
+44,2024-02-01,Larissa,Minas Gerais,Uberlândia,Webcam Hd,5,2499,12495
+45,2024-04-17,Natália,Sao Paulo,Campinas,Mouse Logitech,3,799,2397
+46,2024-04-20,Paula,São Paulo,Sorocaba,Monitor Lg,6,3599,21594
+47,2024-02-13,Carlos,Minas Gerais,Uberlândia,Headset Gamer,5,1299,6495
+48,2024-01-07,Carlos,São Paulo,São Paulo,Teclado Mecânico,4,3599,14396
+50,2024-05-22,Eduarda,São Paulo,Sorocaba,Headset Gamer,2,3599,7198
+51,2024-06-05,Felipe,Rio De Janeiro,Niterói,Webcam Hd,7,3599,25193
+52,2024-03-11,Isabela,Minas Gerais,Belo Horizonte,Teclado Mecânico,8,399,3192
+54,2024-04-16,Otávio,São Paulo,Campinas,Teclado Mecânico,6,3599,21594
+56,2024-05-19,Henrique,Minas Gerais,Uberlândia,Ssd 1Tb,4,3599,14396
+57,2024-03-27,Eduarda,Rio de Janeiro,Niterói,Notebook Dell,3,3599,10797
+58,2024-06-13,Felipe,São Paulo,São Paulo,Notebook Dell,3,3599,10797
+59,2024-04-26,Isabela,São Paulo,São Paulo,Webcam Hd,6,2499,14994
+60,2024-05-18,Carlos,São Paulo,Campinas,Headset Gamer,6,399,2394
+61,2024-06-08,Rafael,São Paulo,Sorocaba,Teclado Mecânico,4,250,1000
+64,2024-06-02,Otávio,Minas Gerais,Uberlândia,Monitor Lg,1,1299,1299
+65,2024-04-17,Marcos,São Paulo,Sorocaba,Webcam Hd,2,2499,4998
+66,2024-05-13,Otávio,Sao Paulo,São Paulo,Ssd 1Tb,8,3599,28792
+67,2024-12-03,Natália,São Paulo,Campinas,Teclado Mecânico,4,3599,14396
+68,2024-05-04,Larissa,São Paulo,Sorocaba,Webcam Hd,6,799,4794
+69,2024-01-03,Henrique,Minas Gerais,Uberlândia,Monitor Lg,4,180,720
+70,2024-01-05,Carlos,Minas Gerais,Belo Horizonte,Teclado Mecânico,8,120,960
+71,2024-06-18,Marcos,Rio De Janeiro,Niterói,Teclado Mecânico,6,3599,21594
+72,2024-03-19,Gabriela,Rio De Janeiro,Rio de Janeiro,Headset Gamer,4,180,720
+73,2024-02-25,Daniela,São Paulo,São Paulo,Mouse Logitech,3,799,2397
+74,2024-03-18,Bruno,São Paulo,Sorocaba,Webcam Hd,3,799,2397
+75,2024-05-05,Rafael,Minas Gerais,Uberlândia,Mouse Logitech,1,799,799
+76,2024-05-03,Natália,São Paulo,Campinas,Mouse Logitech,2,180,360
+77,2024-05-24,Daniela,Sao Paulo,São Paulo,Mouse Logitech,2,399,798
+78,2024-04-23,Bruno,Rio de Janeiro,Rio de Janeiro,Ssd 1Tb,7,799,5593
+79,2024-06-18,Felipe,Rio de Janeiro,Rio de Janeiro,Teclado Mecânico,3,399,1197
+80,2024-06-25,Bruno,Rio de Janeiro,Niterói,Ssd 1Tb,8,799,6392
+81,2024-04-26,Gabriela,Minas Gerais,Belo Horizonte,Monitor Lg,4,799,3196
+82,2024-02-08,Bruno,Minas Gerais,Uberlândia,Teclado Mecânico,3,180,540
+84,2024-03-23,Carlos,Rio de Janeiro,Rio de Janeiro,Notebook Dell,5,120,600
+85,2024-01-11,Isabela,Minas Gerais,Uberlândia,Monitor Lg,8,3599,28792
+86,2024-04-30,Larissa,São Paulo,Campinas,Headset Gamer,7,1299,9093
+87,2024-05-06,Paula,Minas Gerais,Uberlândia,Ssd 1Tb,7,120,840
+88,2024-04-13,Otávio,São Paulo,Campinas,Webcam Hd,1,3599,3599
+89,2024-07-05,Isabela,Minas Gerais,Belo Horizonte,Webcam Hd,1,399,399
+90,2024-05-04,Felipe,Minas Gerais,Belo Horizonte,Headset Gamer,1,399,399
+91,2024-02-27,Eduarda,São Paulo,Sorocaba,Ssd 1Tb,8,180,1440
+92,2024-03-05,Eduarda,Rio De Janeiro,Rio de Janeiro,Monitor Lg,4,3599,14396
+93,2024-11-03,Ana,São Paulo,Sorocaba,Mouse Logitech,6,799,4794
+94,2024-04-24,Larissa,Sao Paulo,Sorocaba,Headset Gamer,8,1299,10392
+95,2024-02-18,Otávio,Rio de Janeiro,Niterói,Headset Gamer,7,399,2793
+96,2024-07-04,Bruno,Minas Gerais,Uberlândia,Headset Gamer,3,3599,10797
+97,2024-05-14,Otávio,São Paulo,Campinas,Headset Gamer,1,250,250
+98,2024-08-06,Natália,Rio De Janeiro,Niterói,Monitor Lg,3,1299,3897
+99,2024-01-18,Carlos,Minas Gerais,Belo Horizonte,Notebook Dell,5,399,1995
+100,2024-02-12,Larissa,Rio de Janeiro,Niterói,Notebook Lenovo,1,120,120
+101,2024-02-07,Felipe,Rio de Janeiro,Rio de Janeiro,Webcam Hd,7,250,1750
+103,2024-03-01,Carlos,Minas Gerais,Uberlândia,Monitor Lg,5,250,1250
+104,2024-04-18,Gabriela,Minas Gerais,Uberlândia,Monitor Lg,8,799,6392
+105,2024-05-26,Ana,Rio De Janeiro,Niterói,Teclado Mecânico,5,799,3995
+106,2024-05-07,Henrique,Minas Gerais,Belo Horizonte,Notebook Dell,4,1299,5196
+107,2024-06-17,João,Minas Gerais,Belo Horizonte,Monitor Lg,2,120,240
+108,2024-02-03,Otávio,Minas Gerais,Belo Horizonte,Webcam Hd,5,1299,6495
+109,2024-05-08,Rafael,Minas Gerais,Uberlândia,Webcam Hd,3,799,2397
+110,2024-02-06,Carlos,São Paulo,Campinas,Headset Gamer,7,1299,9093
+111,2024-04-04,Daniela,Rio de Janeiro,Niterói,Notebook Lenovo,7,1299,9093
+112,2024-02-26,Otávio,Minas Gerais,Belo Horizonte,Webcam Hd,8,799,6392
+113,2024-05-06,Eduarda,Rio De Janeiro,Niterói,Notebook Dell,2,399,798
+114,2024-09-02,Otávio,Minas Gerais,Belo Horizonte,Ssd 1Tb,2,3599,7198
+115,2024-04-23,Daniela,São Paulo,Sorocaba,Webcam Hd,4,1299,5196
+116,2024-04-11,Paula,São Paulo,Sorocaba,Webcam Hd,4,180,720
+117,2024-03-26,Carlos,Sao Paulo,Campinas,Notebook Dell,3,399,1197
+118,2024-03-25,Eduarda,São Paulo,Sorocaba,Teclado Mecânico,1,799,799
+119,2024-06-18,Marcos,São Paulo,Sorocaba,Mouse Logitech,3,120,360
+120,2024-03-08,Daniela,São Paulo,São Paulo,Notebook Dell,3,2499,7497
+121,2024-05-31,Bruno,Minas Gerais,Uberlândia,Webcam Hd,8,399,3192
+122,2024-02-05,Rafael,São Paulo,Campinas,Notebook Dell,7,180,1260
+124,2024-06-28,Paula,São Paulo,São Paulo,Ssd 1Tb,4,2499,9996
+125,2024-04-16,Larissa,Rio De Janeiro,Niterói,Headset Gamer,6,2499,14994
+126,2024-01-24,Daniela,São Paulo,Campinas,Headset Gamer,2,2499,4998
+127,2024-05-23,Otávio,Minas Gerais,Uberlândia,Notebook Dell,6,180,1080
+128,2024-06-02,Gabriela,Rio de Janeiro,Niterói,Notebook Dell,6,180,1080
+129,2024-05-22,Henrique,Rio De Janeiro,Rio de Janeiro,Notebook Lenovo,2,799,1598
+130,2024-03-10,Ana,São Paulo,Campinas,Notebook Dell,6,1299,7794
+131,2024-02-06,Natália,São Paulo,São Paulo,Ssd 1Tb,2,399,798
+132,2024-03-20,Eduarda,Rio de Janeiro,Rio de Janeiro,Mouse Logitech,2,120,240
+133,2024-06-18,Otávio,Rio De Janeiro,Rio de Janeiro,Monitor Lg,8,3599,28792
+134,2024-04-20,João,Rio de Janeiro,Rio de Janeiro,Notebook Lenovo,5,3599,17995
+135,2024-02-22,Isabela,São Paulo,São Paulo,Notebook Dell,4,250,1000
+136,2024-04-20,Henrique,Rio De Janeiro,Rio de Janeiro,Notebook Dell,3,2499,7497
+137,2024-05-01,Otávio,Rio De Janeiro,Niterói,Notebook Dell,5,1299,6495
+138,2024-01-06,Marcos,Rio de Janeiro,Niterói,Notebook Lenovo,3,3599,10797
+139,2024-05-30,João,Rio De Janeiro,Rio de Janeiro,Teclado Mecânico,2,2499,4998
+140,2024-05-10,Marcos,São Paulo,Campinas,Mouse Logitech,4,1299,5196
+141,2024-02-20,Felipe,Rio De Janeiro,Niterói,Mouse Logitech,3,180,540
+143,2024-05-09,Paula,Rio de Janeiro,Rio de Janeiro,Notebook Dell,5,3599,17995
+144,2024-06-14,Bruno,São Paulo,Sorocaba,Monitor Lg,7,3599,25193
+145,2024-03-06,Paula,Rio de Janeiro,Niterói,Teclado Mecânico,3,120,360
+146,2024-04-03,Marcos,São Paulo,São Paulo,Mouse Logitech,8,250,2000
+147,2024-06-22,Carlos,Rio De Janeiro,Rio de Janeiro,Ssd 1Tb,1,1299,1299
+148,2024-03-05,Carlos,Rio de Janeiro,Niterói,Ssd 1Tb,3,1299,3897
+149,2024-06-01,Larissa,São Paulo,Sorocaba,Ssd 1Tb,5,2499,12495
+150,2024-06-20,Marcos,Minas Gerais,Belo Horizonte,Notebook Lenovo,6,120,720
+151,2024-02-19,Carlos,Rio De Janeiro,Rio de Janeiro,Webcam Hd,3,250,750
+152,2024-03-27,Eduarda,Minas Gerais,Belo Horizonte,Notebook Dell,3,2499,7497
+153,2024-04-22,Henrique,Minas Gerais,Uberlândia,Mouse Logitech,7,1299,9093
+154,2024-03-02,Marcos,Minas Gerais,Uberlândia,Teclado Mecânico,8,399,3192
+156,2024-05-21,Carlos,Rio de Janeiro,Niterói,Headset Gamer,2,799,1598
+157,2024-01-24,Ana,Rio De Janeiro,Rio de Janeiro,Mouse Logitech,8,1299,10392
+158,2024-04-08,Ana,São Paulo,Campinas,Webcam Hd,6,399,2394
+159,2024-02-05,Eduarda,São Paulo,São Paulo,Webcam Hd,5,3599,17995
+160,2024-01-05,Otávio,São Paulo,São Paulo,Notebook Dell,4,250,1000
+161,2024-01-13,Carlos,São Paulo,São Paulo,Monitor Lg,7,3599,25193
+162,2024-05-11,João,Minas Gerais,Belo Horizonte,Notebook Dell,4,250,1000
+163,2024-05-26,Marcos,São Paulo,Sorocaba,Webcam Hd,3,180,540
+164,2024-04-30,Isabela,Rio de Janeiro,Niterói,Notebook Dell,7,1299,9093
+165,2024-06-17,Bruno,São Paulo,Sorocaba,Webcam Hd,6,250,1500
+166,2024-04-28,Carlos,Minas Gerais,Uberlândia,Mouse Logitech,3,250,750
+167,2024-01-12,João,Sao Paulo,São Paulo,Monitor Lg,1,1299,1299
+168,2024-01-10,Bruno,Rio De Janeiro,Niterói,Headset Gamer,5,1299,6495
+169,2024-12-04,Felipe,Rio De Janeiro,Niterói,Webcam Hd,7,1299,9093
+170,2024-04-18,João,São Paulo,Campinas,Monitor Lg,7,250,1750
+171,2024-03-16,Felipe,Minas Gerais,Uberlândia,Webcam Hd,8,2499,19992
+172,2024-03-31,Bruno,São Paulo,Sorocaba,Headset Gamer,7,799,5593
+173,2024-05-11,Paula,Rio de Janeiro,Rio de Janeiro,Ssd 1Tb,1,250,250
+174,2024-04-03,Eduarda,Minas Gerais,Uberlândia,Teclado Mecânico,7,120,840
+175,2024-01-20,Natália,Rio De Janeiro,Niterói,Webcam Hd,3,1299,3897
+176,2024-02-17,Isabela,São Paulo,Sorocaba,Notebook Lenovo,7,180,1260
+177,2024-03-14,Eduarda,Minas Gerais,Uberlândia,Teclado Mecânico,4,180,720
+178,2024-06-23,João,São Paulo,Campinas,Headset Gamer,6,180,1080
+180,2024-05-26,Carlos,Minas Gerais,Uberlândia,Webcam Hd,8,250,2000
+182,2024-05-12,Eduarda,Minas Gerais,Belo Horizonte,Headset Gamer,3,250,750
+183,2024-02-12,Marcos,Rio De Janeiro,Rio de Janeiro,Mouse Logitech,6,399,2394
+184,2024-05-21,Carlos,Minas Gerais,Belo Horizonte,Teclado Mecânico,3,799,2397
+185,2024-06-08,Ana,Minas Gerais,Belo Horizonte,Mouse Logitech,6,120,720
+186,2024-04-16,João,Minas Gerais,Uberlândia,Teclado Mecânico,1,3599,3599
+187,2024-04-13,Bruno,Minas Gerais,Uberlândia,Teclado Mecânico,8,180,1440
+188,2024-02-22,Larissa,Rio De Janeiro,Niterói,Headset Gamer,3,1299,3897
+189,2024-05-23,Paula,Minas Gerais,Uberlândia,Webcam Hd,6,399,2394
+191,2024-10-02,João,São Paulo,Campinas,Webcam Hd,8,3599,28792
+193,2024-05-17,Eduarda,Rio De Janeiro,Niterói,Headset Gamer,2,2499,4998
+195,2024-03-12,Daniela,Minas Gerais,Uberlândia,Headset Gamer,2,250,500
+196,2024-02-20,Bruno,São Paulo,Campinas,Webcam Hd,7,120,840
+197,2024-12-05,Larissa,Rio De Janeiro,Rio de Janeiro,Webcam Hd,3,250,750
+198,2024-03-27,Rafael,Minas Gerais,Uberlândia,Monitor Lg,8,799,6392
+199,2024-05-29,Isabela,Rio de Janeiro,Rio de Janeiro,Notebook Lenovo,3,3599,10797
+200,2024-06-10,Henrique,Minas Gerais,Belo Horizonte,Mouse Logitech,7,250,1750
+201,2024-03-21,Gabriela,Rio De Janeiro,Niterói,Notebook Dell,3,2499,7497
+202,2024-02-05,Rafael,Minas Gerais,Uberlândia,Notebook Dell,4,1299,5196
+203,2024-05-16,Rafael,Rio de Janeiro,Rio de Janeiro,Mouse Logitech,6,799,4794
+204,2024-03-17,Larissa,São Paulo,São Paulo,Monitor Lg,4,3599,14396
+205,2024-02-01,Marcos,Rio de Janeiro,Niterói,Monitor Lg,7,2499,17493
+206,2024-01-21,Rafael,Minas Gerais,Belo Horizonte,Monitor Lg,8,799,6392
+207,2024-06-27,Henrique,Minas Gerais,Belo Horizonte,Monitor Lg,3,180,540
+208,2024-02-29,Larissa,Minas Gerais,Uberlândia,Teclado Mecânico,2,2499,4998
+209,2024-05-20,Rafael,São Paulo,São Paulo,Mouse Logitech,7,3599,25193
+210,2024-01-16,Felipe,Minas Gerais,Belo Horizonte,Monitor Lg,4,120,480
+211,2024-02-17,João,Rio de Janeiro,Niterói,Ssd 1Tb,1,120,120
+212,2024-05-19,Paula,Minas Gerais,Belo Horizonte,Headset Gamer,8,250,2000
+213,2024-04-27,Larissa,São Paulo,Sorocaba,Webcam Hd,3,120,360
+214,2024-05-06,Carlos,São Paulo,Sorocaba,Teclado Mecânico,7,1299,9093
+215,2024-05-02,Isabela,São Paulo,Campinas,Mouse Logitech,4,120,480
+216,2024-03-18,Marcos,Rio de Janeiro,Rio de Janeiro,Monitor Lg,1,799,799
+217,2024-03-19,Daniela,Rio De Janeiro,Niterói,Notebook Lenovo,7,799,5593
+218,2024-05-02,Otávio,Sao Paulo,São Paulo,Teclado Mecânico,8,1299,10392
+219,2024-06-01,Carlos,Minas Gerais,Belo Horizonte,Teclado Mecânico,8,1299,10392
+220,2024-05-17,Paula,Minas Gerais,Belo Horizonte,Teclado Mecânico,3,1299,3897
+221,2024-04-24,Otávio,Minas Gerais,Belo Horizonte,Notebook Lenovo,8,250,2000
+222,2024-06-01,Gabriela,Minas Gerais,Belo Horizonte,Monitor Lg,5,120,600
+223,2024-06-28,Rafael,Rio de Janeiro,Niterói,Ssd 1Tb,1,180,180
+224,2024-06-13,Paula,São Paulo,São Paulo,Mouse Logitech,6,2499,14994
+225,2024-03-30,Eduarda,Minas Gerais,Belo Horizonte,Mouse Logitech,3,2499,7497
+226,2024-04-28,Henrique,Rio de Janeiro,Niterói,Notebook Dell,7,2499,17493
+227,2024-02-18,Ana,Rio de Janeiro,Rio de Janeiro,Mouse Logitech,1,2499,2499
+228,2024-09-01,Bruno,Minas Gerais,Uberlândia,Notebook Lenovo,1,399,399
+229,2024-02-05,Larissa,Sao Paulo,Sorocaba,Teclado Mecânico,5,399,1995
+230,2024-02-06,João,Rio De Janeiro,Rio de Janeiro,Teclado Mecânico,4,2499,9996
+231,2024-05-06,Larissa,Minas Gerais,Uberlândia,Ssd 1Tb,6,2499,14994
+232,2024-04-06,Henrique,Rio De Janeiro,Rio de Janeiro,Mouse Logitech,8,399,3192
+233,2024-04-15,Henrique,Minas Gerais,Belo Horizonte,Notebook Dell,3,2499,7497
+234,2024-04-04,Isabela,Rio De Janeiro,Rio de Janeiro,Notebook Lenovo,4,120,480
