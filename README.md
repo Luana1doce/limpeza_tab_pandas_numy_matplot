@@ -40,10 +40,7 @@ The following transformations were performed:
 * Converted dates from different formats into a valid datetime format.
 * Standardized date separators.
 * Converted negative quantities and prices into positive values.
-* Created a new **Revenue** column using:
 
-```python
-Revenue = Quantity × Unit Price
 ```
 
 ---
