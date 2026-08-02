@@ -1,4 +1,4 @@
-# 📊 Sales Data Cleaning and Analysis with Python
+ Sales Data Cleaning and Analysis with Python
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python">
@@ -7,9 +7,9 @@
   <img src="https://img.shields.io/badge/Matplotlib-Data%20Visualization-orange">
 </p>
 
-## 📌 Project Overview
+ Project Overview
 
-This project demonstrates a complete data cleaning and exploratory analysis workflow using Python.
+This project demonstrates a data cleaning and exploratory analysis workflow using Python.
 
 The original dataset intentionally contained several data quality issues, such as inconsistent text formatting, duplicated records, missing values, invalid numeric values, and dates stored in multiple formats.
 
@@ -17,7 +17,7 @@ The objective was to transform the raw dataset into a clean and reliable dataset
 
 ---
 
-## 🛠 Technologies Used
+ Technologies Used
 
 * Python
 * Pandas
@@ -26,7 +26,7 @@ The objective was to transform the raw dataset into a clean and reliable dataset
 
 ---
 
-## 🧹 Data Cleaning Process
+ Data Cleaning Process
 
 The following transformations were performed:
 
@@ -48,7 +48,7 @@ Revenue = Quantity × Unit Price
 
 ---
 
-## 📈 Exploratory Data Analysis
+Exploratory Data Analysis
 
 The project includes analyses such as:
 
@@ -62,7 +62,7 @@ The project includes analyses such as:
 
 ---
 
-## 📊 Visualizations
+ Visualizations
 
 The following charts were generated using Matplotlib:
 
@@ -72,7 +72,7 @@ The following charts were generated using Matplotlib:
 
 ---
 
-## 📂 Output Files
+ Output Files
 
 After processing the data, the project generates:
 
